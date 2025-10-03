@@ -1,0 +1,6 @@
+<records>
+  <record><id>1</id><name>Tran</name></record>
+  <record><id>2</id><name>Trung</name></record>
+  <record></record> <!-- lỗi (trống) -->
+  <record><id>3</id><name>Hieu</name></record>
+</records>

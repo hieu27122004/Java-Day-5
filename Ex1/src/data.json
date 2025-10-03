@@ -1,0 +1,4 @@
+{"id":1, "name":"Tran"}
+{"id":2, "name":"Trung"}
+{"id":3, "name":"Hieu"}
+{id:4, name:Error}   // lỗi, không phải JSON hợp lệ
